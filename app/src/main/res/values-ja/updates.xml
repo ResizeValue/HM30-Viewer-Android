@@ -1,0 +1,17 @@
+<resources>
+    <string name="update_check">アップデートを確認</string>
+    <string name="update_checking">アップデートを確認中…</string>
+    <string name="update_current">最新バージョンを使用しています。</string>
+    <string name="update_failed">アップデートを検証できませんでした。インターネット接続を確認して、もう一度お試しください。</string>
+    <string name="update_title">HM30 Viewer %1$s</string>
+    <string name="update_ready">アップデートの検証が完了しました。Android でインストールの確認を求められます。</string>
+    <string name="update_metered">この接続でアップデート（%1$s MB）をダウンロードしますか？</string>
+    <string name="update_download">ダウンロード</string>
+    <string name="update_downloading">アップデートをダウンロード中…</string>
+    <string name="update_install">インストール</string>
+    <string name="update_later">後で</string>
+    <string name="update_permission">HM30 Viewer にアップデートのインストールを許可してから、この画面に戻ってください。</string>
+    <string name="update_open">設定を開く</string>
+    <string name="update_idle">アップデートの前に映像の接続を切断してください。</string>
+    <string name="update_error">Android でインストーラを起動できませんでした。設定からもう一度お試しください。</string>
+</resources>

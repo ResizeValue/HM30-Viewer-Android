@@ -1,0 +1,17 @@
+<resources>
+    <string name="update_check">檢查更新</string>
+    <string name="update_checking">正在檢查更新…</string>
+    <string name="update_current">已是最新版本。</string>
+    <string name="update_failed">無法驗證更新。請檢查網路連線後再試一次。</string>
+    <string name="update_title">HM30 Viewer %1$s</string>
+    <string name="update_ready">更新已通過驗證，可以安裝。Android 會請您確認安裝。</string>
+    <string name="update_metered">要使用目前的連線下載更新（%1$s MB）嗎？</string>
+    <string name="update_download">下載</string>
+    <string name="update_downloading">正在下載更新…</string>
+    <string name="update_install">安裝</string>
+    <string name="update_later">稍後</string>
+    <string name="update_permission">請允許 HM30 Viewer 安裝更新，然後返回此畫面。</string>
+    <string name="update_open">開啟設定</string>
+    <string name="update_idle">更新前請中斷視訊連線。</string>
+    <string name="update_error">Android 無法啟動安裝程式。請從設定中再試一次。</string>
+</resources>

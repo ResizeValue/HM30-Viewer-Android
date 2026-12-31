@@ -1,0 +1,30 @@
+<resources>
+    <string name="idle">연결 준비 완료</string>
+    <string name="connecting">연결 중…</string>
+    <string name="retry">다시 연결 중…</string>
+    <string name="live">실시간</string>
+    <string name="failed">영상 신호 없음</string>
+    <string name="no_wifi">Wi-Fi 연결 안 됨</string>
+    <string name="wifi_ok">Wi-Fi 연결됨</string>
+    <string name="wifi_settings">Wi-Fi 설정</string>
+    <string name="hint">HM30 Wi-Fi 네트워크에 연결하세요. Android에 인터넷을 사용할 수 없다고 표시되어도 연결을 유지하세요.</string>
+    <string name="trouble">HM30의 무선 연결, 카메라 전원, 스트림 주소를 확인하세요. UDP로 전환해 볼 수도 있습니다.</string>
+    <string name="connect">연결</string>
+    <string name="disconnect">연결 해제</string>
+    <string name="stop">중지</string>
+    <string name="again">다시 시도</string>
+    <string name="full">전체 화면</string>
+    <string name="exit_full">전체 화면 종료</string>
+    <string name="source">영상 소스</string>
+    <string name="auto">자동</string>
+    <string name="custom">주소 직접 입력</string>
+    <string name="address">RTSP 주소</string>
+    <string name="transport">프로토콜</string>
+    <string name="invalid">IPv4 주소, 포트, 경로가 포함된 유효한 RTSP URL을 입력하세요.</string>
+    <string name="save">저장</string>
+    <string name="cancel">취소</string>
+    <string name="connection">연결</string>
+    <string name="switch_source">변경 사항을 저장하면 새 소스에 연결됩니다.</string>
+    <string name="active">영상 재생 중입니다. 영상을 탭하면 전체 화면으로 볼 수 있습니다.</string>
+    <string name="waiting">첫 프레임 대기 중…</string>
+</resources>

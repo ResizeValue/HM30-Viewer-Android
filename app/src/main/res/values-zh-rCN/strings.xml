@@ -1,0 +1,30 @@
+<resources>
+    <string name="idle">准备就绪</string>
+    <string name="connecting">正在连接…</string>
+    <string name="retry">正在重新连接…</string>
+    <string name="live">直播中</string>
+    <string name="failed">无视频信号</string>
+    <string name="no_wifi">Wi-Fi 未连接</string>
+    <string name="wifi_ok">Wi-Fi 已连接</string>
+    <string name="wifi_settings">Wi-Fi 设置</string>
+    <string name="hint">请连接到 HM30 的 Wi-Fi 网络。即使 Android 提示无法访问互联网，也请保持连接。</string>
+    <string name="trouble">请检查 HM30 的无线链路、相机电源和视频流地址。也可以尝试使用 UDP。</string>
+    <string name="connect">连接</string>
+    <string name="disconnect">断开连接</string>
+    <string name="stop">停止</string>
+    <string name="again">重试</string>
+    <string name="full">全屏</string>
+    <string name="exit_full">退出全屏</string>
+    <string name="source">视频源</string>
+    <string name="auto">自动</string>
+    <string name="custom">自定义地址</string>
+    <string name="address">RTSP 地址</string>
+    <string name="transport">传输协议</string>
+    <string name="invalid">请输入包含 IPv4 地址、端口和路径的有效 RTSP 网址。</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="connection">连接</string>
+    <string name="switch_source">保存更改后将连接到新的视频源。</string>
+    <string name="active">正在播放视频。点按画面即可全屏观看。</string>
+    <string name="waiting">正在等待第一帧…</string>
+</resources>

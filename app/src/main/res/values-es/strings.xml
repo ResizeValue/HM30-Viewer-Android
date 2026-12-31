@@ -1,0 +1,30 @@
+<resources>
+    <string name="idle">Listo para conectar</string>
+    <string name="connecting">Conectando…</string>
+    <string name="retry">Reconectando…</string>
+    <string name="live">En directo</string>
+    <string name="failed">Sin señal de vídeo</string>
+    <string name="no_wifi">Wi-Fi desconectado</string>
+    <string name="wifi_ok">Wi-Fi conectado</string>
+    <string name="wifi_settings">Ajustes de Wi-Fi</string>
+    <string name="hint">Conéctate a la red Wi-Fi del HM30 y mantén la conexión aunque Android indique que no hay internet.</string>
+    <string name="trouble">Comprueba el enlace de radio del HM30, la alimentación de la cámara y la dirección de la transmisión. También puedes probar UDP.</string>
+    <string name="connect">Conectar</string>
+    <string name="disconnect">Desconectar</string>
+    <string name="stop">Detener</string>
+    <string name="again">Reintentar</string>
+    <string name="full">Pantalla completa</string>
+    <string name="exit_full">Salir de pantalla completa</string>
+    <string name="source">Fuente de vídeo</string>
+    <string name="auto">Automática</string>
+    <string name="custom">Dirección personalizada</string>
+    <string name="address">Dirección RTSP</string>
+    <string name="transport">Protocolo</string>
+    <string name="invalid">Introduce una URL RTSP válida con dirección IPv4, puerto y ruta.</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="connection">Conexión</string>
+    <string name="switch_source">Guarda los cambios para conectarte a la nueva fuente.</string>
+    <string name="active">Reproduciendo vídeo. Toca la imagen para verla a pantalla completa.</string>
+    <string name="waiting">Esperando el primer fotograma…</string>
+</resources>

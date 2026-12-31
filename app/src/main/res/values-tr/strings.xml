@@ -1,0 +1,30 @@
+<resources>
+    <string name="idle">Bağlantıya hazır</string>
+    <string name="connecting">Bağlanıyor…</string>
+    <string name="retry">Yeniden bağlanıyor…</string>
+    <string name="live">Canlı</string>
+    <string name="failed">Video sinyali yok</string>
+    <string name="no_wifi">Wi-Fi bağlantısı yok</string>
+    <string name="wifi_ok">Wi-Fi bağlı</string>
+    <string name="wifi_settings">Wi-Fi ayarları</string>
+    <string name="hint">HM30 Wi-Fi ağına bağlanın. Android internet olmadığını bildirse bile ağdan ayrılmayın.</string>
+    <string name="trouble">HM30 radyo bağlantısını, kameranın güç kaynağını ve yayın adresini kontrol edin. UDP’yi de deneyebilirsiniz.</string>
+    <string name="connect">Bağlan</string>
+    <string name="disconnect">Bağlantıyı kes</string>
+    <string name="stop">Durdur</string>
+    <string name="again">Tekrar dene</string>
+    <string name="full">Tam ekran</string>
+    <string name="exit_full">Tam ekrandan çık</string>
+    <string name="source">Video kaynağı</string>
+    <string name="auto">Otomatik</string>
+    <string name="custom">Özel adres</string>
+    <string name="address">RTSP adresi</string>
+    <string name="transport">Protokol</string>
+    <string name="invalid">IPv4 adresi, bağlantı noktası ve yol içeren geçerli bir RTSP URL’si girin.</string>
+    <string name="save">Kaydet</string>
+    <string name="cancel">İptal</string>
+    <string name="connection">Bağlantı</string>
+    <string name="switch_source">Yeni kaynağa bağlanmak için değişiklikleri kaydedin.</string>
+    <string name="active">Video oynatılıyor. Tam ekrana geçmek için görüntüye dokunun.</string>
+    <string name="waiting">İlk kare bekleniyor…</string>
+</resources>

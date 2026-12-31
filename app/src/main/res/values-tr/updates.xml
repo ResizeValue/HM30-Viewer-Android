@@ -1,0 +1,17 @@
+<resources>
+    <string name="update_check">Güncellemeleri kontrol et</string>
+    <string name="update_checking">Güncellemeler kontrol ediliyor…</string>
+    <string name="update_current">En son sürümü kullanıyorsunuz.</string>
+    <string name="update_failed">Güncelleme doğrulanamadı. İnternet bağlantınızı kontrol edip tekrar deneyin.</string>
+    <string name="update_title">HM30 Viewer %1$s</string>
+    <string name="update_ready">Güncelleme doğrulandı ve hazır. Android, yüklemeyi onaylamanızı isteyecek.</string>
+    <string name="update_metered">%1$s MB boyutundaki güncelleme bu bağlantı üzerinden indirilsin mi?</string>
+    <string name="update_download">İndir</string>
+    <string name="update_downloading">Güncelleme indiriliyor…</string>
+    <string name="update_install">Yükle</string>
+    <string name="update_later">Daha sonra</string>
+    <string name="update_permission">HM30 Viewer uygulamasına güncellemeleri yükleme izni verip bu ekrana dönün.</string>
+    <string name="update_open">Ayarları aç</string>
+    <string name="update_idle">Güncellemeden önce video bağlantısını kesin.</string>
+    <string name="update_error">Android yükleyiciyi başlatamadı. Ayarlar bölümünden tekrar deneyin.</string>
+</resources>

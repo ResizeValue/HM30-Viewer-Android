@@ -1,0 +1,18 @@
+<resources>
+    <style name="ViewerTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#0B1016</item>
+        <item name="android:colorBackground">#10171F</item>
+        <item name="android:colorAccent">#67E8C3</item>
+        <item name="android:statusBarColor">#0B1016</item>
+        <item name="android:navigationBarColor">#0B1016</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:alertDialogTheme">@style/ViewerDialog</item>
+    </style>
+    <style name="ViewerDialog" parent="android:style/Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/dialog_panel</item>
+        <item name="android:colorAccent">#67E8C3</item>
+        <item name="android:colorButtonNormal">#263945</item>
+        <item name="android:colorBackground">#151E28</item>
+    </style>
+</resources>
