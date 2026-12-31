@@ -1,0 +1,30 @@
+<resources>
+    <string name="idle">接続準備完了</string>
+    <string name="connecting">接続中…</string>
+    <string name="retry">再接続中…</string>
+    <string name="live">ライブ</string>
+    <string name="failed">映像信号なし</string>
+    <string name="no_wifi">Wi-Fi 未接続</string>
+    <string name="wifi_ok">Wi-Fi 接続済み</string>
+    <string name="wifi_settings">Wi-Fi 設定</string>
+    <string name="hint">HM30 の Wi-Fi に接続してください。Android でインターネットに接続できないと表示されても、接続を維持してください。</string>
+    <string name="trouble">HM30 の無線接続、カメラの電源、ストリームのアドレスを確認してください。UDP に切り替えることもできます。</string>
+    <string name="connect">接続</string>
+    <string name="disconnect">切断</string>
+    <string name="stop">停止</string>
+    <string name="again">再試行</string>
+    <string name="full">全画面表示</string>
+    <string name="exit_full">全画面表示を終了</string>
+    <string name="source">映像ソース</string>
+    <string name="auto">自動</string>
+    <string name="custom">アドレスを指定</string>
+    <string name="address">RTSP アドレス</string>
+    <string name="transport">プロトコル</string>
+    <string name="invalid">IPv4 アドレス、ポート、パスを含む有効な RTSP URL を入力してください。</string>
+    <string name="save">保存</string>
+    <string name="cancel">キャンセル</string>
+    <string name="connection">接続</string>
+    <string name="switch_source">変更を保存すると、新しいソースに接続します。</string>
+    <string name="active">再生中です。映像をタップすると全画面で表示されます。</string>
+    <string name="waiting">最初のフレームを待機中…</string>
+</resources>

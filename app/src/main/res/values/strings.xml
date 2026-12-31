@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name" translatable="false">HM30 Viewer</string>
+    <string name="status_text" translatable="false">%1$s%2$s</string>
+    <string name="pair_text" translatable="false">%1$s  ·  %2$s</string>
+    <string name="idle">Ready to connect</string>
+    <string name="connecting">Connecting…</string>
+    <string name="retry">Reconnecting…</string>
+    <string name="live">Live</string>
+    <string name="failed">No video signal</string>
+    <string name="no_wifi">Wi-Fi disconnected</string>
+    <string name="wifi_ok">Wi-Fi connected</string>
+    <string name="wifi_settings">Wi-Fi settings</string>
+    <string name="hint">Join the HM30 Wi-Fi network and stay connected even if Android says there is no internet.</string>
+    <string name="trouble">Check the HM30 radio link, camera power and stream address. You can also try UDP.</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="stop">Stop</string>
+    <string name="again">Try again</string>
+    <string name="full">Full screen</string>
+    <string name="exit_full">Exit full screen</string>
+    <string name="source">Video source</string>
+    <string name="auto">Automatic</string>
+    <string name="custom">Custom address</string>
+    <string name="address">RTSP address</string>
+    <string name="transport">Transport</string>
+    <string name="invalid">Enter a valid RTSP URL with an IPv4 address, port and path.</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="connection">Connection</string>
+    <string name="switch_source">Save to reconnect to the new source.</string>
+    <string name="active">Video is playing. Tap the image to enter full screen.</string>
+    <string name="waiting">Waiting for the first frame…</string>
+</resources>

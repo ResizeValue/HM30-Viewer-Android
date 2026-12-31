@@ -1,0 +1,17 @@
+<resources>
+    <string name="update_check">Check for updates</string>
+    <string name="update_checking">Checking for updates…</string>
+    <string name="update_current">You have the latest version.</string>
+    <string name="update_failed">Could not verify the update. Check your internet connection and try again.</string>
+    <string name="update_title">HM30 Viewer %1$s</string>
+    <string name="update_ready">The verified update is ready. Android will ask you to confirm installation.</string>
+    <string name="update_metered">Download the %1$s MB update using this connection?</string>
+    <string name="update_download">Download</string>
+    <string name="update_downloading">Downloading update…</string>
+    <string name="update_install">Install</string>
+    <string name="update_later">Later</string>
+    <string name="update_permission">Allow HM30 Viewer to install updates, then return to this screen.</string>
+    <string name="update_open">Open settings</string>
+    <string name="update_idle">Disconnect the video before updating.</string>
+    <string name="update_error">Android could not start the installer. Try again from Settings.</string>
+</resources>

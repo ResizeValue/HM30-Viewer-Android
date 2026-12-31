@@ -1,0 +1,17 @@
+<resources>
+    <string name="update_check">Проверить обновления</string>
+    <string name="update_checking">Проверяем обновления…</string>
+    <string name="update_current">У вас последняя версия.</string>
+    <string name="update_failed">Не удалось проверить обновление. Проверьте подключение к интернету и повторите попытку.</string>
+    <string name="update_title">HM30 Viewer %1$s</string>
+    <string name="update_ready">Обновление проверено и готово к установке. Android попросит подтвердить установку.</string>
+    <string name="update_metered">Скачать обновление (%1$s МБ) через это подключение?</string>
+    <string name="update_download">Скачать</string>
+    <string name="update_downloading">Скачиваем обновление…</string>
+    <string name="update_install">Установить</string>
+    <string name="update_later">Позже</string>
+    <string name="update_permission">Разрешите HM30 Viewer устанавливать обновления, затем вернитесь на этот экран.</string>
+    <string name="update_open">Открыть настройки</string>
+    <string name="update_idle">Перед обновлением отключитесь от видеопотока.</string>
+    <string name="update_error">Не удалось запустить установщик Android. Повторите попытку в настройках.</string>
+</resources>

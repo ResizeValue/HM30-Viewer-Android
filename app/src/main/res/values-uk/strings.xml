@@ -1,0 +1,30 @@
+<resources>
+    <string name="idle">Готово до підключення</string>
+    <string name="connecting">Підключення…</string>
+    <string name="retry">Повторне підключення…</string>
+    <string name="live">Наживо</string>
+    <string name="failed">Немає відеосигналу</string>
+    <string name="no_wifi">Wi-Fi не підключено</string>
+    <string name="wifi_ok">Wi-Fi підключено</string>
+    <string name="wifi_settings">Налаштування Wi-Fi</string>
+    <string name="hint">Підключіться до мережі Wi-Fi модуля HM30. Якщо Android повідомить, що немає інтернету, залишайтеся в цій мережі.</string>
+    <string name="trouble">Перевірте радіозв’язок між модулями HM30, живлення камери й адресу потоку. Можна також спробувати UDP.</string>
+    <string name="connect">Підключитися</string>
+    <string name="disconnect">Відключитися</string>
+    <string name="stop">Зупинити</string>
+    <string name="again">Спробувати ще раз</string>
+    <string name="full">На весь екран</string>
+    <string name="exit_full">Вийти з повноекранного режиму</string>
+    <string name="source">Джерело відео</string>
+    <string name="auto">Автоматично</string>
+    <string name="custom">Власна адреса</string>
+    <string name="address">Адреса RTSP</string>
+    <string name="transport">Протокол</string>
+    <string name="invalid">Введіть коректну URL-адресу RTSP з IPv4-адресою, портом і шляхом.</string>
+    <string name="save">Зберегти</string>
+    <string name="cancel">Скасувати</string>
+    <string name="connection">Підключення</string>
+    <string name="switch_source">Збережіть зміни, щоб підключитися до нового джерела.</string>
+    <string name="active">Відео відтворюється. Торкніться зображення, щоб розгорнути його на весь екран.</string>
+    <string name="waiting">Очікування першого кадру…</string>
+</resources>
